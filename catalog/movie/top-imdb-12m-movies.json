@@ -8,7 +8,7 @@
    "posterShape": "poster",
    "imdbRating": "8.6",
    "releaseInfo": "2026",
-   "description": "IMDb 8.6 from 97,275 votes. Released 2026-10-16."
+   "description": "IMDb 8.6 from 98,451 votes. Released 2026-10-16."
   },
   {
    "id": "tt2056785",
@@ -18,17 +18,7 @@
    "posterShape": "poster",
    "imdbRating": "8.4",
    "releaseInfo": "2026",
-   "description": "IMDb 8.4 from 47,350 votes. Released 2026-10-23."
-  },
-  {
-   "id": "tt44766123",
-   "type": "movie",
-   "name": "NAZA",
-   "poster": "https://images.metahub.space/poster/small/tt44766123/img",
-   "posterShape": "poster",
-   "imdbRating": "8.4",
-   "releaseInfo": "2026",
-   "description": "IMDb 8.4 from 12,127 votes. Released 2026-10-16."
+   "description": "IMDb 8.4 from 48,037 votes. Released 2026-10-23."
   },
   {
    "id": "tt33764258",
@@ -38,7 +28,7 @@
    "posterShape": "poster",
    "imdbRating": "8.3",
    "releaseInfo": "2026",
-   "description": "IMDb 8.3 from 634,725 votes. Released 2026-07-17."
+   "description": "IMDb 8.3 from 636,643 votes. Released 2026-07-17."
   },
   {
    "id": "tt31514146",
@@ -48,7 +38,17 @@
    "posterShape": "poster",
    "imdbRating": "8.3",
    "releaseInfo": "2026",
-   "description": "IMDb 8.3 from 79,232 votes. Released 2026-04-24."
+   "description": "IMDb 8.3 from 79,400 votes. Released 2026-04-24."
+  },
+  {
+   "id": "tt44766123",
+   "type": "movie",
+   "name": "NAZA",
+   "poster": "https://images.metahub.space/poster/small/tt44766123/img",
+   "posterShape": "poster",
+   "imdbRating": "8.3",
+   "releaseInfo": "2026",
+   "description": "IMDb 8.3 from 12,259 votes. Released 2026-10-16."
   },
   {
    "id": "tt12042730",
@@ -58,17 +58,7 @@
    "posterShape": "poster",
    "imdbRating": "8.2",
    "releaseInfo": "2026",
-   "description": "IMDb 8.2 from 631,480 votes. Released 2026-03-20."
-  },
-  {
-   "id": "tt11995650",
-   "type": "movie",
-   "name": "I Play Rocky",
-   "poster": "https://images.metahub.space/poster/small/tt11995650/img",
-   "posterShape": "poster",
-   "imdbRating": "8.2",
-   "releaseInfo": "2026",
-   "description": "IMDb 8.2 from 29,018 votes. Released 2026-11-20."
+   "description": "IMDb 8.2 from 632,742 votes. Released 2026-03-20."
   },
   {
    "id": "tt15799564",
@@ -78,17 +68,17 @@
    "posterShape": "poster",
    "imdbRating": "8.1",
    "releaseInfo": "2026",
-   "description": "IMDb 8.1 from 37,491 votes. Released 2026-11-06."
+   "description": "IMDb 8.1 from 37,723 votes. Released 2026-11-06."
   },
   {
-   "id": "tt31378509",
+   "id": "tt11995650",
    "type": "movie",
-   "name": "Dune: Part Three",
-   "poster": "https://images.metahub.space/poster/small/tt31378509/img",
+   "name": "I Play Rocky",
+   "poster": "https://images.metahub.space/poster/small/tt11995650/img",
    "posterShape": "poster",
-   "imdbRating": "7.9",
+   "imdbRating": "8.1",
    "releaseInfo": "2026",
-   "description": "IMDb 7.9 from 60,976 votes. Released 2026-12-18."
+   "description": "IMDb 8.1 from 30,411 votes. Released 2026-11-20."
   },
   {
    "id": "tt37287335",
@@ -98,7 +88,7 @@
    "posterShape": "poster",
    "imdbRating": "7.8",
    "releaseInfo": "2026",
-   "description": "IMDb 7.8 from 459,483 votes. Released 2026-05-15."
+   "description": "IMDb 7.8 from 460,476 votes. Released 2026-05-15."
   },
   {
    "id": "tt22084616",
@@ -108,7 +98,17 @@
    "posterShape": "poster",
    "imdbRating": "7.8",
    "releaseInfo": "2026",
-   "description": "IMDb 7.8 from 431,716 votes. Released 2026-07-31."
+   "description": "IMDb 7.8 from 433,862 votes. Released 2026-07-31."
+  },
+  {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "poster": "https://images.metahub.space/poster/small/tt31378509/img",
+   "posterShape": "poster",
+   "imdbRating": "7.8",
+   "releaseInfo": "2026",
+   "description": "IMDb 7.8 from 73,232 votes. Released 2026-12-18."
   },
   {
    "id": "tt32333324",
@@ -118,7 +118,7 @@
    "posterShape": "poster",
    "imdbRating": "7.7",
    "releaseInfo": "2026",
-   "description": "IMDb 7.7 from 12,617 votes. Released 2026-08-25."
+   "description": "IMDb 7.7 from 12,763 votes. Released 2026-08-25."
   },
   {
    "id": "tt33100314",
@@ -128,7 +128,7 @@
    "posterShape": "poster",
    "imdbRating": "7.6",
    "releaseInfo": "2026",
-   "description": "IMDb 7.6 from 58,509 votes. Released 2026-05-08."
+   "description": "IMDb 7.6 from 58,573 votes. Released 2026-05-08."
   },
   {
    "id": "tt18259538",
@@ -138,7 +138,7 @@
    "posterShape": "poster",
    "imdbRating": "7.6",
    "releaseInfo": "2026",
-   "description": "IMDb 7.6 from 35,851 votes. Released 2026-07-25."
+   "description": "IMDb 7.6 from 35,934 votes. Released 2026-07-25."
   },
   {
    "id": "tt32916440",
@@ -148,7 +148,7 @@
    "posterShape": "poster",
    "imdbRating": "7.5",
    "releaseInfo": "2025",
-   "description": "IMDb 7.5 from 236,322 votes. Released 2025-12-25."
+   "description": "IMDb 7.5 from 236,603 votes. Released 2025-12-25."
   },
   {
    "id": "tt31450459",
@@ -158,17 +158,7 @@
    "posterShape": "poster",
    "imdbRating": "7.5",
    "releaseInfo": "2026",
-   "description": "IMDb 7.5 from 52,540 votes. Released 2026-10-02."
-  },
-  {
-   "id": "tt14173636",
-   "type": "movie",
-   "name": "The Invite",
-   "poster": "https://images.metahub.space/poster/small/tt14173636/img",
-   "posterShape": "poster",
-   "imdbRating": "7.4",
-   "releaseInfo": "2026",
-   "description": "IMDb 7.4 from 121,322 votes. Released 2026-07-10."
+   "description": "IMDb 7.5 from 52,805 votes. Released 2026-10-02."
   },
   {
    "id": "tt32558705",
@@ -178,7 +168,7 @@
    "posterShape": "poster",
    "imdbRating": "7.4",
    "releaseInfo": "2026",
-   "description": "IMDb 7.4 from 72,596 votes. Released 2026-11-20."
+   "description": "IMDb 7.4 from 73,450 votes. Released 2026-11-20."
   },
   {
    "id": "tt6262770",
@@ -188,7 +178,7 @@
    "posterShape": "poster",
    "imdbRating": "7.4",
    "releaseInfo": "2026",
-   "description": "IMDb 7.4 from 23,285 votes. Released 2026-10-16."
+   "description": "IMDb 7.4 from 23,421 votes. Released 2026-10-16."
   },
   {
    "id": "tt36583977",
@@ -198,7 +188,7 @@
    "posterShape": "poster",
    "imdbRating": "7.4",
    "releaseInfo": "2026",
-   "description": "IMDb 7.4 from 14,473 votes. Released 2026-09-25."
+   "description": "IMDb 7.4 from 14,538 votes. Released 2026-09-25."
   },
   {
    "id": "tt11378946",
@@ -208,7 +198,7 @@
    "posterShape": "poster",
    "imdbRating": "7.3",
    "releaseInfo": "2026",
-   "description": "IMDb 7.3 from 207,956 votes. Released 2026-04-24."
+   "description": "IMDb 7.3 from 208,321 votes. Released 2026-04-24."
   },
   {
    "id": "tt32565993",
@@ -218,7 +208,17 @@
    "posterShape": "poster",
    "imdbRating": "7.3",
    "releaseInfo": "2026",
-   "description": "IMDb 7.3 from 132,932 votes. Released 2026-05-08."
+   "description": "IMDb 7.3 from 133,180 votes. Released 2026-05-08."
+  },
+  {
+   "id": "tt14173636",
+   "type": "movie",
+   "name": "The Invite",
+   "poster": "https://images.metahub.space/poster/small/tt14173636/img",
+   "posterShape": "poster",
+   "imdbRating": "7.3",
+   "releaseInfo": "2026",
+   "description": "IMDb 7.3 from 122,027 votes. Released 2026-07-10."
   },
   {
    "id": "tt29355505",
@@ -228,7 +228,7 @@
    "posterShape": "poster",
    "imdbRating": "7.3",
    "releaseInfo": "2026",
-   "description": "IMDb 7.3 from 113,625 votes. Released 2026-06-19."
+   "description": "IMDb 7.3 from 113,791 votes. Released 2026-06-19."
   },
   {
    "id": "tt34890576",
@@ -238,7 +238,7 @@
    "posterShape": "poster",
    "imdbRating": "7.3",
    "releaseInfo": "2026",
-   "description": "IMDb 7.3 from 86,794 votes. Released 2026-10-23."
+   "description": "IMDb 7.3 from 87,920 votes. Released 2026-10-23."
   },
   {
    "id": "tt32547691",
@@ -248,7 +248,7 @@
    "posterShape": "poster",
    "imdbRating": "7.3",
    "releaseInfo": "2026",
-   "description": "IMDb 7.3 from 48,581 votes. Released 2026-05-29."
+   "description": "IMDb 7.3 from 48,762 votes. Released 2026-05-29."
   },
   {
    "id": "tt30343021",
@@ -258,7 +258,7 @@
    "posterShape": "poster",
    "imdbRating": "7.3",
    "releaseInfo": "2025",
-   "description": "IMDb 7.3 from 35,171 votes. Released 2025-12-25."
+   "description": "IMDb 7.3 from 35,193 votes. Released 2025-12-25."
   },
   {
    "id": "tt32141377",
@@ -268,7 +268,7 @@
    "posterShape": "poster",
    "imdbRating": "7.2",
    "releaseInfo": "2026",
-   "description": "IMDb 7.2 from 139,859 votes. Released 2026-01-16."
+   "description": "IMDb 7.2 from 139,975 votes. Released 2026-01-16."
   },
   {
    "id": "tt26443616",
@@ -278,7 +278,7 @@
    "posterShape": "poster",
    "imdbRating": "7.2",
    "releaseInfo": "2026",
-   "description": "IMDb 7.2 from 93,403 votes. Released 2026-03-06."
+   "description": "IMDb 7.2 from 93,489 votes. Released 2026-03-06."
   },
   {
    "id": "tt10375624",
@@ -288,7 +288,7 @@
    "posterShape": "poster",
    "imdbRating": "7.2",
    "releaseInfo": "2026",
-   "description": "IMDb 7.2 from 62,499 votes. Released 2026-06-19."
+   "description": "IMDb 7.2 from 62,549 votes. Released 2026-06-19."
   },
   {
    "id": "tt1756855",
@@ -298,7 +298,7 @@
    "posterShape": "poster",
    "imdbRating": "7.2",
    "releaseInfo": "2026",
-   "description": "IMDb 7.2 from 58,364 votes. Released 2026-08-28."
+   "description": "IMDb 7.2 from 58,840 votes. Released 2026-08-28."
   },
   {
    "id": "tt33296751",
@@ -308,7 +308,7 @@
    "posterShape": "poster",
    "imdbRating": "7.2",
    "releaseInfo": "2026",
-   "description": "IMDb 7.2 from 46,022 votes. Released 2026-05-29."
+   "description": "IMDb 7.2 from 46,227 votes. Released 2026-05-29."
   },
   {
    "id": "tt33095251",
@@ -318,7 +318,7 @@
    "posterShape": "poster",
    "imdbRating": "7.2",
    "releaseInfo": "2026",
-   "description": "IMDb 7.2 from 32,982 votes. Released 2026-08-21."
+   "description": "IMDb 7.2 from 33,188 votes. Released 2026-08-21."
   },
   {
    "id": "tt29552248",
@@ -328,7 +328,7 @@
    "posterShape": "poster",
    "imdbRating": "7.2",
    "releaseInfo": "2026",
-   "description": "IMDb 7.2 from 27,349 votes. Released 2026-05-01."
+   "description": "IMDb 7.2 from 27,381 votes. Released 2026-05-01."
   },
   {
    "id": "tt29611136",
@@ -338,7 +338,7 @@
    "posterShape": "poster",
    "imdbRating": "7.2",
    "releaseInfo": "2026",
-   "description": "IMDb 7.2 from 20,164 votes. Released 2026-10-30."
+   "description": "IMDb 7.2 from 20,424 votes. Released 2026-10-30."
   },
   {
    "id": "tt42863533",
@@ -348,7 +348,7 @@
    "posterShape": "poster",
    "imdbRating": "7.2",
    "releaseInfo": "2026",
-   "description": "IMDb 7.2 from 13,944 votes. Released 2026-06-12."
+   "description": "IMDb 7.2 from 13,951 votes. Released 2026-06-12."
   },
   {
    "id": "tt29028515",
@@ -358,7 +358,7 @@
    "posterShape": "poster",
    "imdbRating": "7.2",
    "releaseInfo": "2026",
-   "description": "IMDb 7.2 from 11,862 votes. Released 2026-05-19."
+   "description": "IMDb 7.2 from 11,885 votes. Released 2026-05-19."
   },
   {
    "id": "tt33071426",
@@ -368,7 +368,7 @@
    "posterShape": "poster",
    "imdbRating": "7.1",
    "releaseInfo": "2026",
-   "description": "IMDb 7.1 from 154,857 votes. Released 2026-04-03."
+   "description": "IMDb 7.1 from 155,242 votes. Released 2026-04-03."
   },
   {
    "id": "tt13609648",
@@ -378,7 +378,7 @@
    "posterShape": "poster",
    "imdbRating": "7.1",
    "releaseInfo": "2026",
-   "description": "IMDb 7.1 from 16,366 votes. Released 2026-10-16."
+   "description": "IMDb 7.1 from 16,464 votes. Released 2026-10-16."
   },
   {
    "id": "tt1341338",
@@ -388,7 +388,7 @@
    "posterShape": "poster",
    "imdbRating": "7.0",
    "releaseInfo": "2026",
-   "description": "IMDb 7.0 from 91,457 votes. Released 2026-02-13."
+   "description": "IMDb 7.0 from 91,558 votes. Released 2026-02-13."
   },
   {
    "id": "tt7526136",
@@ -398,7 +398,7 @@
    "posterShape": "poster",
    "imdbRating": "7.0",
    "releaseInfo": "2026",
-   "description": "IMDb 7.0 from 82,507 votes. Released 2026-09-25."
+   "description": "IMDb 7.0 from 83,036 votes. Released 2026-09-25."
   },
   {
    "id": "tt32321317",
@@ -408,7 +408,7 @@
    "posterShape": "poster",
    "imdbRating": "6.9",
    "releaseInfo": "2026",
-   "description": "IMDb 6.9 from 26,728 votes. Released 2026-02-27."
+   "description": "IMDb 6.9 from 26,755 votes. Released 2026-02-27."
   },
   {
    "id": "tt39792948",
@@ -418,7 +418,7 @@
    "posterShape": "poster",
    "imdbRating": "6.9",
    "releaseInfo": "2026",
-   "description": "IMDb 6.9 from 18,724 votes. Released 2026-03-11."
+   "description": "IMDb 6.9 from 18,731 votes. Released 2026-03-11."
   },
   {
    "id": "tt21357150",
@@ -428,7 +428,7 @@
    "posterShape": "poster",
    "imdbRating": "6.8",
    "releaseInfo": "2026",
-   "description": "IMDb 6.8 from 161,375 votes. Released 2026-12-18."
+   "description": "IMDb 6.8 from 184,651 votes. Released 2026-12-18."
   },
   {
    "id": "tt32430579",
@@ -438,7 +438,7 @@
    "posterShape": "poster",
    "imdbRating": "6.8",
    "releaseInfo": "2026",
-   "description": "IMDb 6.8 from 103,305 votes. Released 2026-02-13."
+   "description": "IMDb 6.8 from 103,385 votes. Released 2026-02-13."
   },
   {
    "id": "tt28014327",
@@ -448,7 +448,7 @@
    "posterShape": "poster",
    "imdbRating": "6.8",
    "releaseInfo": "2026",
-   "description": "IMDb 6.8 from 63,083 votes. Released 2026-09-04."
+   "description": "IMDb 6.8 from 63,237 votes. Released 2026-09-04."
   },
   {
    "id": "tt34206385",
@@ -458,7 +458,7 @@
    "posterShape": "poster",
    "imdbRating": "6.8",
    "releaseInfo": "2026",
-   "description": "IMDb 6.8 from 61,010 votes. Released 2026-09-25."
+   "description": "IMDb 6.8 from 61,361 votes. Released 2026-09-25."
   },
   {
    "id": "tt22526100",
@@ -468,7 +468,7 @@
    "posterShape": "poster",
    "imdbRating": "6.8",
    "releaseInfo": "2026",
-   "description": "IMDb 6.8 from 38,580 votes. Released 2026-09-23."
+   "description": "IMDb 6.8 from 38,656 votes. Released 2026-09-23."
   },
   {
    "id": "tt32104007",
@@ -478,7 +478,7 @@
    "posterShape": "poster",
    "imdbRating": "6.8",
    "releaseInfo": "2026",
-   "description": "IMDb 6.8 from 15,863 votes. Released 2026-07-03."
+   "description": "IMDb 6.8 from 15,882 votes. Released 2026-07-03."
   },
   {
    "id": "tt26657236",
@@ -488,7 +488,7 @@
    "posterShape": "poster",
    "imdbRating": "6.7",
    "releaseInfo": "2026",
-   "description": "IMDb 6.7 from 266,906 votes. Released 2026-05-29."
+   "description": "IMDb 6.7 from 267,455 votes. Released 2026-05-29."
   },
   {
    "id": "tt8036976",
@@ -498,7 +498,7 @@
    "posterShape": "poster",
    "imdbRating": "6.7",
    "releaseInfo": "2026",
-   "description": "IMDb 6.7 from 169,006 votes. Released 2026-01-30."
+   "description": "IMDb 6.7 from 169,165 votes. Released 2026-01-30."
   }
  ]
 }
